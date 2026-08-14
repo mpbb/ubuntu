@@ -20,7 +20,8 @@ jobs:
 
       - name: Download Ubuntu 26.04 ARM64 Desktop
         run: |
-          wget -O ubuntu.iso \
+          curl -fsSL \
+            -o ubuntu.iso \
             https://cdimage.ubuntu.com/ubuntu/releases/26.04/release/ubuntu-26.04-desktop-arm64.iso
 
       - name: Extract ISO
